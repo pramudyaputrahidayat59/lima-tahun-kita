@@ -147,7 +147,7 @@ body.ready{overflow:hidden}
       .then(async r=>{
         if(!r.ok)throw Error('missing');
         const data = new Uint8Array(await r.arrayBuffer());
-        if(data.byteLength!==8336796)throw Error('incomplete');
+        if(data.byteLength!==8428940)throw Error('incomplete');
         return data;
       }).catch(()=>{ download=null;return null; });
     return download;
